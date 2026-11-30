@@ -1,0 +1,9 @@
+Project: Automated Web Scraper with Scheduler
+Suggested academic explanation:
+- Objective: automate collection of publicly available sample book-listing data.
+- Input: HTML pages from Books to Scrape demo website.
+- Processing: Requests downloads HTML; BeautifulSoup parses elements.
+- Storage: SQLite database.
+- Export: CSV file for viewing in Excel.
+- Automation: scheduler repeats the task every 60 minutes.
+- Limitation: page structure changes may require updating CSS selectors; the scheduler runs only while the Python program/computer remains active.
